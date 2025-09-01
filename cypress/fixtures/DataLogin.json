@@ -1,0 +1,7 @@
+{
+  "validUser": "Admin",
+  "validPw": "admin123",
+  "invalidUser": "User",
+  "invalidPw": "katasandi"
+
+}
